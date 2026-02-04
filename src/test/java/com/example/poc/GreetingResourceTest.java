@@ -17,7 +17,7 @@ public class GreetingResourceTest {
         Response response = resource.greet("John");
 
         // ASSERT
-        assertEquals(200, response.getStatus());
+        assertEquals(201, response.getStatus());
         assertEquals("Hello John from TestApp", response.getEntity());
     }
 
